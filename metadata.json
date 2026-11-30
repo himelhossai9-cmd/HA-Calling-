@@ -1,0 +1,13 @@
+{
+  "name": "HA Calling",
+  "description": "Hybrid SIM and SIP VoIP calling app with Dual-SIM selection, Android Keystore SIP credential storage, anti-disconnect foreground service, STUN/NAT keep-alive, and real-time RTP audio telemetry.",
+  "requestFramePermissions": [
+    "RECORD_AUDIO",
+    "CALL_PHONE",
+    "READ_PHONE_STATE",
+    "READ_CONTACTS",
+    "POST_NOTIFICATIONS",
+    "BLUETOOTH_CONNECT"
+  ],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

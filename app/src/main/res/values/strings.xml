@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">HA Calling</string>
+    <string name="notification_channel_calls_name">Active &amp; Incoming Calls</string>
+    <string name="notification_channel_calls_desc">Persistent notifications for active VoIP calls and incoming SIP rings</string>
+    <string name="notification_channel_sip_name">SIP Connection Status</string>
+    <string name="notification_channel_sip_desc">Background registration and anti-disconnect status for SIP VoIP</string>
+</resources>
